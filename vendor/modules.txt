@@ -169,6 +169,8 @@ github.com/kr/pretty
 github.com/kr/text
 # github.com/longhorn/go-common-libs v0.0.0-20261114062950-d3ec8b4403d1
 ## explicit; go 1.26.0
+github.com/longhorn/go-common-libs/crypto
+github.com/longhorn/go-common-libs/crypto/keystore
 github.com/longhorn/go-common-libs/exec
 github.com/longhorn/go-common-libs/io
 github.com/longhorn/go-common-libs/ns
