@@ -2,7 +2,7 @@
 
 FROM golangci/golangci-lint:v2.15.0@sha256:fbfcfd12a6f8d7f1b97b3362ca80fc2a244d46863148c73cb88e7793af96c481 AS golangci-lint
 
-FROM registry.suse.com/bci/golang:1.26@sha256:f6f04957fbc16399c76b1e8266cc7d0f3b4a5434b824fb251d7e3ae559d6a910 AS base
+FROM registry.suse.com/bci/golang:1.26@sha256:5cf08cf5a9d3ca5e243c0e51af2380579bd6e882e253a86b2a958135cd73ed4b AS base
 
 ARG TARGETARCH
 ARG http_proxy
